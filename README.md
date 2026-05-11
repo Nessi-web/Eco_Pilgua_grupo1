@@ -7,7 +7,7 @@ Este trabajo forma parte de la Evaluación 3 de la asignatura Diseño WEB: Funda
 *Despliegue en Vivo
 El sitio se encuentra desplegado y funcional en el siguiente enlace:
 
-link:  /pendiente/ 
+link:  https://ecopilgua2.netlify.app/
 
 *Tecnologías Utilizadas
 HTML5 & CSS3: Estructura semántica y diseño visual personalizado.
