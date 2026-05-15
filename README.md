@@ -2,7 +2,7 @@ Eco Pilgua - Proyecto de Migración y Diseño Web 🍃
 *Descripción del Proyecto
 Este repositorio contiene la evolución final del sitio web de Eco Pilgua, un emprendimiento chileno dedicado a la papelería creativa y sublimación. El proyecto consistió en la migración integral del contenido previo a un entorno profesional basado en el Bootstrap 5 Portfolio Template, asegurando escalabilidad y diseño responsivo.
 
-Este trabajo forma parte de la Evaluación 3 de la asignatura Diseño WEB: Fundamentos de Desarrollo WEB (Bimestre 1, 2026) en IPLACEX.
+Este trabajo forma parte del examen final de la asignatura Diseño WEB: Fundamentos de Desarrollo WEB (Bimestre 1, 2026) en IPLACEX.
 
 *Despliegue en Vivo
 El sitio se encuentra desplegado y funcional en el siguiente enlace:
